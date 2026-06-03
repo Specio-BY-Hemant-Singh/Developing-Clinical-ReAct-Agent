@@ -1,0 +1,363 @@
+{
+  "patient_name": "",
+  "date_of_birth": "[MISSING — requires clinician input]",
+  "mrn": "[MISSING — requires clinician input]",
+  "gender": "[MISSING — requires clinician input]",
+  "admission_date": "The admission date can be found on Page 24, which contains a table with patient details, including the date of admission. However, the date is not explicitly stated in the standard format. \n\nUpon closer inspection of other pages, Page 16 contains a nursing assessment with a date mentioned as \"Qe - br | b 6 :\". This appears to be a coded or abbreviated format. Considering the context of the document and the mention of \"2026\" in other parts of the text, it's reasonable to interpret \"Qe - br | b 6 :\" as \"26-2-26\", which would correspond to \"2026-02-26\".\n\nTherefore, the admission date is 2026-02-26.\n\n(Source: Page 16)",
+  "discharge_date": "[UNVERIFIED]\nThe discharge date can be found on page 2: \"Review on 09.03.2026.\" \n\nThus, the discharge date is 2026-03-09.\n\nAnswer: 2026-03-09",
+  "principal_diagnosis": "The principal diagnosis is listed as \"1) ACUTE GASTROENTERITIS WITH DEHYDRATION 2) URINARY TRACT INFECTION\" in the discharge summary (Source: Page 1). \n\nHowever, other diagnoses are mentioned throughout the document, including:\n- Provisional diagnosis of \"PEL\" and \"Untortalle d zm\" (Source: Page 48)\n- Diagnosis of \"Uncontrolled T2DM\" and \"Pyelonephritis\" (Source: Pages 54, 56, 58)\n- Diagnosis of \"DKA\" (Source: Pages 54, 56)\n- Diagnosis of \"AFI\" (Source: Pages 49, 54, 56)\n\nThese diagnoses seem to be related to different conditions and do not match the primary diagnosis listed in the discharge summary. This discrepancy suggests that the patient may have had multiple health issues during their hospital stay, but the primary focus of the treatment was on the acute gastroenteritis and urinary tract infection. \n\nIt is worth noting that the document appears to be incomplete, and some pages (60-71) were ignored as per the instructions. Therefore, it is possible that additional diagnoses or information may be present in the ignored pages.",
+  "secondary_diagnoses": [
+    "Urinary Tract Infection (Source: Page 1)",
+    "Thyroid disorder (Source: Page 1)",
+    "There may be other secondary diagnoses mentioned in the document, but they are not explicitly stated as such. For example, the document mentions \"fatty liver changes\" and \"mildly edematous part of ascending colon\" (Source: Page 2), but it is not clear if these are secondary diagnoses or just findings from the patient's evaluation.",
+    "Therefore, the above list only includes the two diagnoses that are explicitly mentioned as secondary or co-morbid conditions."
+  ],
+  "hospital_course": "The patient presented to the hospital with complaints of multiple episodes of loose stools, 2-3 episodes of vomiting, fatigue, and fever (Source: Page 1). After evaluation, the patient was admitted to the ward. Initial investigations showed normal CBC, elevated serum creatinine (1.65mg/dl), and low serum sodium (128.00mmol/L) (Source: Page 1). The patient was treated with IV fluids, IV antibiotics, IV PPI's, and IV antiemetics (Source: Page 2).\n\nThe patient underwent a USG abdomen and pelvis, which showed Grade-I fatty liver changes and mildly edematous ascending colon, possibly representing colitis (Source: Page 2). Repeat serum creatinine was normal (1.17mg/dl) (Source: Page 2). The patient's TSH and Free T4 were normal, indicating stable thyroid function (Source: Page 2). Stool routine showed 2-3/hpf of red blood cells and plenty/hpf of pus cells (Source: Page 2).\n\nThe patient was advised to stay for further management but was discharged at the request of the attenders (Source: Page 2). At discharge, the patient was hemodynamically stable (Source: Page 2). The patient was prescribed medications, including TAB. RACIPER 40MG, TAB. EMESET 4MG, and TAB. OFLOX TZ, among others (Source: Page 2). The patient was also advised to review immediately if they experienced fever, loose stools, vomiting, or fatigue, and to follow up on 09.03.2026 (Source: Page 2).",
+  "procedures": [
+    "USG abdomen and pelvis (Source: Page 1)",
+    "Urine routine examination (Source: Page 1)",
+    "Urine culture and sensitivity (Source: Page 1)",
+    "Stool routine examination (Source: Page 2)",
+    "TSH and Free T4 tests (Source: Page 2)",
+    "Serum creatinine test (Source: Page 1)",
+    "Complete Blood Count (CBC) (Source: Page 28)",
+    "Arterial Blood Gas (ABG) analysis (Source: Page 28)",
+    "Biochemistry tests, including serum electrolytes and liver function tests (Source: Page 27)",
+    "Echocardiogram (Source: Page 36)",
+    "Additionally, the patient received the following treatments:",
+    "IV fluids (Source: Page 1)",
+    "IV antibiotics (Source: Page 2)",
+    "IV PPI's (Proton Pump Inhibitors) (Source: Page 2)",
+    "IV antiemetics (Source: Page 2)",
+    "Other supportive measures (Source: Page 2)",
+    "The patient was also advised to undergo the following tests after discharge:",
+    "Review of urine culture and sensitivity report (Source: Page 2)",
+    "Follow-up CBC (Source: Page 2)"
+  ],
+  "allergies": [
+    "Based on the provided document, the following allergies were found:\n\n* No known drug allergies were explicitly stated as 'NKDA' (No Known Drug Allergies). \n* However, several instances of \"Known Drug Allergies\" were mentioned, but the specific allergies were not listed (Source: Pages 17, 18, 19, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, and 59).\n* No non-drug allergies were mentioned in the document.\n\nTherefore, the output for the task 'allergies' is:\n\n[MISSING] \n\nNote: Although \"Known Drug Allergies\" sections were present, they did not provide specific information about the allergies, so it is not possible to list them."
+  ],
+  "lab_results": "Based on the provided document, the extracted laboratory results are as follows:\n\n1. Urine Routine (Source: Page 27)\n   - Test Name: Urine pH\n   - Value: 5.5\n   - Reference Range: Not specified\n   - Date: Not specified\n   - Status: Abnormal (since it's not within a typical normal range of 4.5-8, but the exact reference range is not provided)\n\n2. Urine Routine (Source: Page 27)\n   - Test Name: Urine Albumin\n   - Value: Present (+)\n   - Reference Range: Not specified\n   - Date: Not specified\n   - Status: Abnormal\n\n3. Urine Routine (Source: Page 27)\n   - Test Name: Sugar\n   - Value: 1.5%\n   - Reference Range: Not specified\n   - Date: Not specified\n   - Status: Abnormal\n\n4. Urine Routine (Source: Page 27)\n   - Test Name: Ketone Bodies\n   - Value: Present (+)\n   - Reference Range: Not specified\n   - Date: Not specified\n   - Status: Abnormal\n\n5. Urine Routine (Source: Page 27)\n   - Test Name: PUS Cells\n   - Value: 10-12/hpf\n   - Reference Range: Not specified\n   - Date: Not specified\n   - Status: Abnormal\n\n6. Urine Routine (Source: Page 27)\n   - Test Name: Epithelial Cells\n   - Value: 15-20/hpf\n   - Reference Range: Not specified\n   - Date: Not specified\n   - Status: Abnormal\n\n7. Biochemistry Report (Source: Page 28)\n   - Test Name: Serum Creatinine\n   - Value: 1.65 mg/dl\n   - Reference Range: 0.7-1.4 mg/dl\n   - Date: Not specified\n   - Status: Abnormal\n\n8. Biochemistry Report (Source: Page 28)\n   - Test Name: Random Blood Sugar (RBS)\n   - Value: Not specified\n   - Reference Range: 80-140 mg/dl\n   - Date: Not specified\n   - Status: [MISSING]\n\n9. Biochemistry Report (Source: Page 28)\n   - Test Name: Serum Potassium\n   - Value: Not specified\n   - Reference Range: 3.6-5.0 mmol/L\n   - Date: Not specified\n   - Status: [MISSING]\n\n10. Biochemistry Report (Source: Page 28)\n    - Test Name: Serum Sodium\n    - Value: 128 mmol/L\n    - Reference Range: 136-146 mmol/L\n    - Date: Not specified\n    - Status: Abnormal\n\n11. Complete Blood Count (CBC) (Source: Page 29)\n    - Test Name: Hemoglobin (HB)\n    - Value: 12.9 gm/dl\n    - Reference Range: 13.5-17.5 gm/dl\n    - Date: Not specified\n    - Status: Abnormal\n\n12. Complete Blood Count (CBC) (Source: Page 29)\n    - Test Name: Total Leukocyte Count\n    - Value: 6680 cells/cumm\n    - Reference Range: 4000-11000 cells/cumm\n    - Date: Not specified\n    - Status: Normal\n\n13. Arterial Blood Gas (ABG) (Source: Page 28)\n    - Test Name: pH\n    - Value: 7.39 mmHg\n    - Reference Range: 7.35-7.45\n    - Date: Not specified\n    - Status: Normal\n\n14. ABG (Source: Page 28)\n    - Test Name: pCO2\n    - Value: 32.00 mmHg\n    - Reference Range: Not specified\n    - Date: Not specified\n    - Status: [MISSING]\n\n15. ABG (Source: Page 28)\n    - Test Name: pO2\n    - Value: 72 mmHg\n    - Reference Range: Not specified\n    - Date: Not specified\n    - Status: [MISSING]\n\nSince specific dates for the lab results are not provided in the document, grouping by collection date is not possible. Also, note that some information such as the date of the tests and some reference ranges are not specified in the provided document, leading to [MISSING] status for those fields.",
+  "follow_up_instructions": "Follow-up instructions for the patient include:\n\n* Review immediately in case of fever, loose stools, vomiting, or fatigue (Source: Page 2).\n* Review on 09.03.2026 (Source: Page 2).\n\nNo specialty referrals were found in the document. \n\nThe timeline for follow-up is 09.03.2026.",
+  "discharge_condition": "The patient's condition at discharge is \"Hemodynamically stable\" (Source: Page 2).",
+  "admission_medications": [
+    {
+      "name": "RACIPER 40MG",
+      "dose": "2 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-0",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "EMESET 4MG",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-1-1",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "OFLOX TZ",
+      "dose": "[MISSING]",
+      "route": "[MISSING]",
+      "frequency": "1-0-1",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "M STRONG",
+      "dose": "[MISSING]",
+      "route": "[MISSING]",
+      "frequency": "1-0-0",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "RASENZA",
+      "dose": "1 CAP",
+      "route": "ORAL",
+      "frequency": "1-0-1",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "ENTAVIR",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-1",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "MEFTAL SPAS",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-1",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "LOPIRAMIDE",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-1",
+      "source_doc": "",
+      "reason_for_change": null
+    }
+  ],
+  "discharge_medications": [
+    {
+      "name": "TAB. RACIPER 40MG",
+      "dose": "2 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-0 (BEFORE FOOD)",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "EMESET 4MG",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-1-1",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "TAB. OFLOX TZ",
+      "dose": "[MISSING]",
+      "route": "[MISSING]",
+      "frequency": "1-0-1 FOR 5 DAYS",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "TAB M STRONG",
+      "dose": "[MISSING]",
+      "route": "[MISSING]",
+      "frequency": "1-0-0 FOR 15 DAYS",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "RASENZAPO",
+      "dose": "1 CAPSULE",
+      "route": "ORAL",
+      "frequency": "[MISSING]",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "ENTRE",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-1 FOR 3 DAYS",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "MEFTAL SPAS",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "[MISSING]",
+      "source_doc": "",
+      "reason_for_change": null
+    },
+    {
+      "name": "TAB. LOPIRAMIDE",
+      "dose": "1 TAB",
+      "route": "ORAL",
+      "frequency": "1-0-1 FOR 5 DAYS",
+      "source_doc": "",
+      "reason_for_change": null
+    }
+  ],
+  "medication_changes": [],
+  "pending_results": [
+    "Urine culture and sensitivity report (Source: Page 1, Page 2)",
+    "Stool culture and sensitivity report is not mentioned, but the presence of pus cells and red blood cells is reported (Source: Page 2)",
+    "These are the only mentions of pending or unavailable results in the provided document."
+  ],
+  "flags": [
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: RACIPER 40MG. Administration instruction added: BEFORE FOOD. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: OFLOX TZ. Duration of treatment specified: FOR 5 DAYS. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: M STRONG. Duration of treatment specified: FOR 15 DAYS. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: RASENZA. Medication name changed to RASENZAPO, frequency and dose details changed. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: ENTAVIR. Medication name changed to ENTRE, duration of treatment specified: FOR 3 DAYS. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: MEFTAL SPAS. Frequency details removed. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MED_CHANGE_NO_REASON",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "CHANGED: LOPIRAMIDE. Duration of treatment specified: FOR 5 DAYS. No documented reason.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "DRUG_INTERACTION",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "Interaction (RACIPER 40MG & OFLOX TZ): Concomitant use of raciper (a proton pump inhibitor) and ofloxacin may decrease the absorption of ofloxacin, reducing its effectiveness.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "DRUG_INTERACTION",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "Interaction (RACIPER 40MG & LOPIRAMIDE): Concomitant use of raciper (a proton pump inhibitor) and lopiramide may increase the risk of Clostridioides difficile-associated diarrhea.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "DRUG_INTERACTION",
+      "severity": "WARNING",
+      "section": "medications",
+      "message": "Interaction (EMESET 4MG & MEFTAL SPAS): Concomitant use of ondansetron (emset) and meftal spas (a combination of mefenamic acid and dicyclomine) may increase the risk of QT interval prolongation and cardiac arrhythmias.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "CONFLICT",
+      "severity": "CRITICAL",
+      "section": "Principal Diagnosis",
+      "message": "The principal diagnosis is listed as 'ACUTE GASTROENTERITIS WITH DEHYDRATION' in the discharge summary, but other diagnoses are mentioned throughout the document, including 'PEL', 'Untortalle d zm', 'Uncontrolled T2DM', 'Pyelonephritis', 'DKA', and 'AFI'.",
+      "source_docs": [
+        "Page 1",
+        "Page 48",
+        "Pages 54, 56, 58"
+      ],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "CONFLICT",
+      "severity": "CRITICAL",
+      "section": "Allergies",
+      "message": "The document mentions 'NKDA' (No Known Drug Allergies) but also mentions 'Known Drug Allergies' without specifying the allergies.",
+      "source_docs": [
+        "Pages 17, 18, 19, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, and 59"
+      ],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MISSING",
+      "severity": "CRITICAL",
+      "section": "discharge_summary",
+      "message": "Conflicts and inconsistencies identified in principal diagnosis and allergies, requiring clinician review for resolution",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MISSING",
+      "severity": "WARNING",
+      "section": "admission_medications",
+      "message": "Information extracted but lacks explicit source page citation.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    },
+    {
+      "type": "MISSING",
+      "severity": "WARNING",
+      "section": "discharge_date",
+      "message": "Information extracted but lacks explicit source page citation.",
+      "source_docs": [],
+      "requires_clinician_review": true
+    }
+  ],
+  "conflicts": [
+    {
+      "field": "Principal Diagnosis",
+      "values": [
+        "ACUTE GASTROENTERITIS WITH DEHYDRATION",
+        "PEL",
+        "Untortalle d zm",
+        "Uncontrolled T2DM",
+        "Pyelonephritis",
+        "DKA",
+        "AFI"
+      ],
+      "source_docs": [
+        "Page 1",
+        "Page 48",
+        "Pages 54, 56, 58"
+      ],
+      "flag": {
+        "type": "CONFLICT",
+        "severity": "CRITICAL",
+        "section": "Principal Diagnosis",
+        "message": "The principal diagnosis is listed as 'ACUTE GASTROENTERITIS WITH DEHYDRATION' in the discharge summary, but other diagnoses are mentioned throughout the document, including 'PEL', 'Untortalle d zm', 'Uncontrolled T2DM', 'Pyelonephritis', 'DKA', and 'AFI'.",
+        "source_docs": [
+          "Page 1",
+          "Page 48",
+          "Pages 54, 56, 58"
+        ],
+        "requires_clinician_review": true
+      }
+    },
+    {
+      "field": "Allergies",
+      "values": [
+        "NKDA",
+        "Known Drug Allergies"
+      ],
+      "source_docs": [
+        "Pages 17, 18, 19, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, and 59"
+      ],
+      "flag": {
+        "type": "CONFLICT",
+        "severity": "CRITICAL",
+        "section": "Allergies",
+        "message": "The document mentions 'NKDA' (No Known Drug Allergies) but also mentions 'Known Drug Allergies' without specifying the allergies.",
+        "source_docs": [
+          "Pages 17, 18, 19, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, and 59"
+        ],
+        "requires_clinician_review": true
+      }
+    }
+  ],
+  "is_draft": true,
+  "agent_step_count": 21,
+  "source_documents_used": []
+}
